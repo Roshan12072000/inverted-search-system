@@ -1,0 +1,7 @@
+#0;am;1;f2.txt;1;#
+#0;as;1;f2.txt;2;#
+#4;Emertxe;2;f1.txt;1;f2.txt;1;#
+#4;emertxe;1;f2.txt;1;#
+#7;hi;2;f1.txt;1;f2.txt;1;#
+#7;hello;2;f1.txt;4;f2.txt;2;#
+#7;how;2;f1.txt;2;f2.txt;1;#
